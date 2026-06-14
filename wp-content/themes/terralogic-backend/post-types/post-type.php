@@ -1,0 +1,1 @@
+<?php require_once('custom_post_type_our_services.php'); ?>
